@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite PDMGuard 1.13.0, revision r18, and identify the VERSIONICS build you used."
+type: software
+title: "PDMGuard"
+version: "1.13.0-r18"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - given-names: "Shuokai"
+    family-names: "Wang"
+  - given-names: "Bo"
+    family-names: "Zeng"
+repository-code: "https://github.com/VERSIONICS/VERSIONICS-2026-0003"
+url: "https://github.com/VERSIONICS/VERSIONICS-2026-0003/releases/tag/v1.13.0-r18"
